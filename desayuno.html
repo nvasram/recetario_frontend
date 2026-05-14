@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+
+    <title>Desayunos</title>
+
+    <!-- Bootswatch -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css"
+    />
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+      .recipe-img {
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .card-body {
+        max-height: 400px;
+        overflow-y: auto;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="./img/flambe.png" alt="Logo" style="width: 35px" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarColor01"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarColor01">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle active"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Categorías
+              </a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item active" href="desayuno.html">
+                    Desayuno
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="almuerzo.html"> Almuerzo </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="cena.html"> Cena </a>
+                </li>
+                <li class="nav-item">
+               </li>
+              </ul>
+              
+            </li>
+            <a class="nav-link" href="contacto.html">Contáctanos</a>
+
+            <li class="nav-item">
+            <a class="nav-link" href="#" id="btnFavoritos">
+              Favoritos
+            </a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="container mt-4">
+      <h1 class="mb-4">Recetas de Desayunos</h1>
+
+      <div class="row g-4">
+        <!-- Avocado Toast -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/slide.1.png" class="card-img-top recipe-img" />
+            <div class="card-body">
+              <h5 class="card-title">Tostada de Aguacate con Huevo</h5>
+              <p class="text-muted">Desayuno saludable y fácil.</p>
+              <span class="badge bg-success mb-3">15 min</span>
+
+              <h6>Ingredientes</h6>
+              <ul>
+                <li>2 rebanadas de pan integral</li>
+                <li>1 aguacate maduro</li>
+                <li>2 huevos</li>
+                <li>Sal y pimienta al gusto</li>
+              </ul>
+
+              <h6>Preparación</h6>
+              <ol>
+                <li>Tuesta el pan hasta que esté dorado.</li>
+                <li>Machaca el aguacate con sal y limón.</li>
+                <li>Cocina el huevo a tu gusto.</li>
+                <li>Unta el aguacate en la tostada.</li>
+                <li>Coloca el huevo encima y sirve caliente.</li>
+              </ol>
+               <button
+                class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+                data-receta="Avocado Toast"
+                >
+                🩶 Agregar a favoritos
+               </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- French Toast -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/french_toast.png" class="card-img-top recipe-img" />
+            <div class="card-body">
+              <h5 class="card-title">Tostada a la francesa</h5>
+              <p class="text-muted"> perfectos con miel o fruta.</p>
+              <span class="badge bg-success mb-3">20 min</span>
+
+              <h6>Ingredientes</h6>
+              <ul>
+                <li>4 rebanadas de pan (tipo brioche o pan de caja grueso)</li>
+                <li>2 huevos</li>
+                <li>½ taza de leche</li>
+                <li>1 cucharadita de vainilla</li>
+                <li>1 cucharada de azúcar</li>
+                <li>1 cucharadita de canela </li>
+                <li>Mantequilla para la sartén</li>
+                <h6>Opcional</h6>
+                <li>Fresas</li>
+                <li>Arandanos </li>
+                <li>Miel</li>
+                <li>Azucar glass</li>
+              </ul>
+
+              <h6>Preparación</h6>
+              <ol>
+                <li>En un recipiente mezcla los huevos, la leche, la vainilla, el azúcar y la canela.</li>
+                <li>Sumerge cada rebanada de pan en la mezcla durante unos segundos por cada lado, sin que se deshaga.</li>
+                <li>Derrite un poco de mantequilla en una sartén a fuego medio.</li>
+                <li>Cocina el pan de 2 a 3 minutos por cada lado hasta que esté dorado.</li>
+                <li>Sirve apilando las rebanadas, agrega fresas, arándanos y espolvorea azúcar glass.</li>
+                <li>Finalmente, vierte miel o jarabe por encima y disfruta caliente.</li>
+              </ol>
+              <button
+               class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+               data-receta="French Toast"
+               >
+               🩶 Agregar a favoritos
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- OMELETTE -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/omelette.png" class="card-img-top recipe-img" />
+            <div class="card-body">
+              <h5 class="card-title">Omelette Saludable</h5>
+              <p class="text-muted">Con espinaca y queso fresco.</p>
+              <span class="badge bg-success mb-3">10 min</span>
+
+              <h6>Ingredientes</h6>
+              <ul>
+                <li>2 huevos</li>
+                <li>Espinaca fresca</li>
+                <li>Queso rallado</li>
+                <li>Sal al gusto</li>
+              </ul>
+
+              <h6>Preparación</h6>
+              <ol>
+                <li>Bate los huevos con sal.</li>
+                <li>Vierte en sartén caliente.</li>
+                <li>Agrega espinaca y queso.</li>
+                <li>Dobla el omelette y sirve.</li>
+              </ol>
+              <button
+               class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+               data-receta="Omellete"
+               >
+               🩶 Agregar a favoritos
+               </button>
+              
+            </div>
+          </div>
+        </div>
+        <!-- YOGURT CON GRANOLA -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="./img/yogurt.png" class="card-img-top recipe-img" />
+
+    <div class="card-body">
+      <h5 class="card-title">Yogurt con granola</h5>
+
+      <p class="text-muted">
+        Desayuno fresco, ligero y rápido.
+      </p>
+
+      <span class="badge bg-success mb-3">5 min</span>
+
+      <h6>Ingredientes</h6>
+      <ul>
+        <li>1 taza de yogurt natural</li>
+        <li>½ taza de granola</li>
+        <li>Fresas en rodajas</li>
+        <li>Banano</li>
+        <li>Miel al gusto</li>
+      </ul>
+
+      <h6>Preparación</h6>
+      <ol>
+        <li>Sirve el yogurt en un recipiente.</li>
+        <li>Agrega granola encima.</li>
+        <li>Incorpora las frutas frescas.</li>
+        <li>Finaliza con un poco de miel.</li>
+      </ol>
+        <button
+        class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+         data-receta="Yogurt con granola"
+         >
+         🩶 Agregar a favoritos
+        </button>
+    </div>
+  </div>
+</div>
+<!-- CROISSANT CON HUEVO Y QUESO -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="./img/croissant.png" class="card-img-top recipe-img" />
+
+    <div class="card-body">
+      <h5 class="card-title">Croissant con huevo y queso</h5>
+      <p class="text-muted">Desayuno rápido, fácil y delicioso.</p>
+      <span class="badge bg-success mb-3">15 min</span>
+             
+      <h6>Ingredientes</h6>
+      <ul>
+        <li>1 croissant</li>
+        <li>2 huevos</li>
+        <li>2 rebanadas de queso</li>
+        <li>1 cucharada de mantequilla</li>
+        <li>Hojas de espinaca o rúcula</li>
+        <li>Sal y pimienta al gusto</li>
+      </ul>
+
+      <h6>Preparación</h6>
+      <ol>
+        <li>Corta el croissant por la mitad.</li>
+        <li>En una sartén, derrite la mantequilla a fuego medio.</li>
+        <li>Bate los huevos con sal y pimienta.</li>
+        <li>Cocina los huevos revolviendo suavemente hasta que estén cremosos.</li>
+        <li>Coloca el queso sobre el croissant.</li>
+        <li>Agrega los huevos revueltos y las hojas verdes.</li>
+        <li>Cierra el croissant y sirve caliente.</li>
+      </ol>
+
+      <button
+        class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+         data-receta="Croissant con huevo y queso"
+         >
+         🩶 Agregar a favoritos
+        </button>
+    </div>
+  </div>
+</div>
+<script src="favoritos.js"></script>
+ <script src="mostrarFavoritos.js"></script>
+  </body>
+</html>

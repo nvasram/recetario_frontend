@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" href="./img/favicon.png">
+  <title>Cenas</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    .recipe-img{
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-body{
+      max-height:400px;
+      overflow-y:auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <img src="./img/flambe.png" style="width:35px">
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarColor01">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarColor01">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active"
+            href="#" data-bs-toggle="dropdown">
+            Categorías
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="desayuno.html">Desayuno</a></li>
+            <li><a class="dropdown-item" href="almuerzo.html">Almuerzo</a></li>
+            <li><a class="dropdown-item active" href="cena.html">Cena</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contáctanos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#" id="btnFavoritos">
+            Favoritos
+          </a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <h1 class="mb-4">Recetas de Cenas</h1>
+
+  <div class="row g-4">
+
+    <!-- Wrap de lechuga con carne -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./img/lettucewrap.png" class="card-img-top recipe-img">
+        <div class="card-body">
+          <h5 class="card-title">Wrap de lechuga con carne</h5>
+          <p class="text-muted">Cena ligera y baja en carbohidratos</p>
+          <span class="badge bg-success mb-3">20 min</span>
+
+          <h6>Ingredientes</h6>
+          <ul>
+            <li>300 g carne molida</li>
+            <li>Hojas grandes de lechuga</li>
+            <li>½ cebolla picada</li>
+            <li>1 tomate en cubos</li>
+            <li>1 cucharada salsa de soya</li>
+            <li>Sal y pimienta</li>
+          </ul>
+
+          <h6>Preparación</h6>
+          <ol>
+            <li>Sofríe la carne con cebolla.</li>
+            <li>Agrega sal, pimienta y salsa de soya.</li>
+            <li>Coloca la carne sobre la hoja de lechuga.</li>
+            <li>Agrega tomate y enrolla.</li>
+          </ol>
+           <button
+             class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+              data-receta="Wrap de lechuga con carne"
+              >
+              🩶 Agregar a favoritos
+            </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quesadillas de espinaca -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./img/quesadillas.png" class="card-img-top recipe-img">
+        <div class="card-body">
+          <h5 class="card-title">Quesadillas de espinaca y queso</h5>
+          <p class="text-muted">Rápidas y deliciosas</p>
+          <span class="badge bg-success mb-3">15 min</span>
+
+          <h6>Ingredientes</h6>
+          <ul>
+            <li>2 tortillas de trigo</li>
+            <li>1 taza espinaca fresca</li>
+            <li>½ taza queso mozzarella</li>
+            <li>1 cucharada mantequilla</li>
+          </ul>
+
+          <h6>Preparación</h6>
+          <ol>
+            <li>Saltea la espinaca 2 minutos.</li>
+            <li>Coloca queso y espinaca sobre la tortilla.</li>
+            <li>Cierra y cocina en sartén hasta dorar.</li>
+            <li>Corta en triángulos y sirve.</li>
+          </ol>
+           <button
+             class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+              data-receta="Quesadillas de espinaca"
+              >
+              🩶 Agregar a favoritos
+            </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ensalada mediterránea -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./img/ensalada.png" class="card-img-top recipe-img">
+        <div class="card-body">
+          <h5 class="card-title">Ensalada mediterránea</h5>
+          <p class="text-muted">Fresca y saludable</p>
+          <span class="badge bg-success mb-3">12 min</span>
+
+          <h6>Ingredientes</h6>
+          <ul>
+            <li>Lechuga romana</li>
+            <li>Tomates cherry</li>
+            <li>Pepino en rodajas</li>
+            <li>Queso feta</li>
+            <li>Aceite de oliva</li>
+            <li>Limón</li>
+          </ul>
+
+          <h6>Preparación</h6>
+          <ol>
+            <li>Mezcla todos los vegetales.</li>
+            <li>Agrega queso feta.</li>
+            <li>Corona con aceite y limón.</li>
+          </ol>
+           <button
+             class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+              data-receta="Ensalada Mediterránea"
+              >
+              🩶 Agregar a favoritos
+            </button>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Crema de calabaza -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./img/cremacalabaza.png" class="card-img-top recipe-img">
+        <div class="card-body">
+          <h5 class="card-title">Crema de calabaza</h5>
+          <p class="text-muted">Cena reconfortante</p>
+          <span class="badge bg-success mb-3">30 min</span>
+
+          <h6>Ingredientes</h6>
+          <ul>
+            <li>2 tazas calabaza en cubos</li>
+            <li>1 papa pequeña</li>
+            <li>½ cebolla</li>
+            <li>2 tazas caldo vegetal</li>
+            <li>Sal y pimienta</li>
+          </ul>
+
+          <h6>Preparación</h6>
+          <ol>
+            <li>Hierve todos los ingredientes 20 min.</li>
+            <li>Licúa hasta obtener textura cremosa.</li>
+            <li>Ajusta sal y sirve caliente.</li>
+          </ol>
+           <button
+             class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+              data-receta="Crema de calabaza"
+              >
+              🩶 Agregar a favoritos
+            </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tacos de pollo -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./img/Tacos.png" class="card-img-top recipe-img">
+        <div class="card-body">
+          <h5 class="card-title">Tacos de pollo desmenuzado</h5>
+          <p class="text-muted">Cena práctica y sabrosa</p>
+          <span class="badge bg-success mb-3">25 min</span>
+
+          <h6>Ingredientes</h6>
+          <ul>
+            <li>1 pechuga cocida desmenuzada</li>
+            <li>Tortillas de maíz</li>
+            <li>½ taza salsa roja</li>
+            <li>Lechuga picada</li>
+            <li>Queso rallado</li>
+          </ul>
+
+          <h6>Preparación</h6>
+          <ol>
+            <li>Mezcla el pollo con la salsa.</li>
+            <li>Calienta las tortillas.</li>
+            <li>Rellena con pollo, lechuga y queso.</li>
+          </ol>
+           <button
+             class="btn btn-outline-danger btn-sm btn-favorito mb-3"
+              data-receta="Tacos de pollo"
+              >
+              🩶 Agregar a favoritos
+            </button>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<script src="favoritos.js"></script>
+ <script src="mostrarFavoritos.js"></script>
+
+</body>
+</html>

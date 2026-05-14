@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+
+    <title>Contáctanos</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="./img/flambe.png" alt="Logo" style="width: 35px; height: 35px" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarColor01"
+          aria-controls="navbarColor01"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarColor01">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="acerca.html">Acerca de</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Categorías
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="desayuno.html">Desayuno</a></li>
+                <li><a class="dropdown-item" href="almuerzo.html">Almuerzo</a></li>
+                <li><a class="dropdown-item" href="cena.html">Cena</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="contacto.html">Contáctanos</a>
+            </li>
+
+            <li class="nav-item">
+            <a class="nav-link" href="#" id="btnFavoritos">
+              Favoritos
+            </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container py-4">
+      <h1 class="mb-2">Contáctanos</h1>
+      <p class="text-muted mb-4">
+        Puedes dejar una reseña o enviarnos un mensaje.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Deja tu reseña</h5>
+
+              <form id="formResena">
+                <div class="mb-3">
+                  <label class="form-label" for="nombreResena">Nombre</label>
+                  <input
+                    class="form-control"
+                    id="nombreResena"
+                    type="text"
+                    placeholder="Tu nombre"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="receta">Receta</label>
+                  <select class="form-select" id="receta" required>
+                    <option value="" selected disabled>Selecciona una receta</option>
+                    <option value="Tostada de Aguacate con Huevo">Tostada de Aguacate con Huevo</option>
+                    <option value="Tostada a la francesa">Tostada a la francesa</option>
+                    <option value="Omelette Saludable">Omelette Saludable</option>
+                    <option value="Vegetales al vapor y bolitas de carne">Vegetales al vapor y bolitas de carne</option>
+                    <option value="Pollo en crema de hongos">Pollo en crema de hongos</option>
+                    <option value="Salmón con papas y espárragos">Salmón con papas y espárragos</option>
+                    <option value="Wrap de lechuga con carne">Wrap de lechuga con carne</option>
+                    <option value="Quesadillas de espinaca y queso">Quesadillas de espinaca y queso</option>
+                    <option value="Ensalada mediterránea">Ensalada mediterránea</option>
+                    <option value="Crema de calabaza">Crema de calabaza</option>
+                    <option value="Tacos de pollo desmenuzado">Tacos de pollo desmenuzado</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="calificacion">Calificación</label>
+                  <select class="form-select" id="calificacion" required>
+                    <option value="" selected disabled>Elige una opción</option>
+                    <option value="1">⭐ 1</option>
+                    <option value="2">⭐ 2</option>
+                    <option value="3">⭐ 3</option>
+                    <option value="4">⭐ 4</option>
+                    <option value="5">⭐ 5</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="comentario">Comentario</label>
+                  <textarea
+                    class="form-control"
+                    id="comentario"
+                    rows="3"
+                    placeholder="Escribe tu opinión..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button class="btn btn-primary" type="submit">Enviar reseña</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card h-100 border border-primary">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Envíanos un mensaje</h5>
+
+              <form id="formMensaje">
+                <div class="mb-3">
+                  <label class="form-label" for="nombre">Nombre</label>
+                  <input
+                    class="form-control"
+                    id="nombre"
+                    type="text"
+                    placeholder="Tu nombre"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="correo">Correo</label>
+                  <input
+                    class="form-control"
+                    id="correo"
+                    type="email"
+                    placeholder="tucorreo@email.com"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="asunto">Asunto</label>
+                  <input
+                    class="form-control"
+                    id="asunto"
+                    type="text"
+                    placeholder="Motivo del mensaje"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="mensaje">Mensaje</label>
+                  <textarea
+                    class="form-control"
+                    id="mensaje"
+                    rows="3"
+                    placeholder="Escribe tu mensaje..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-primary text-white mt-5">
+      <div class="container text-center py-4">
+        <h5 class="mb-2">¿Tienes alguna duda o sugerencia?</h5>
+        <p class="mb-0">Contáctanos y comparte tu opinión sobre nuestras recetas.</p>
+      </div>
+    </footer>
+
+    <script src="contacto.js"></script>
+
+    <script src="mostrarFavoritos.js"></script>
+  </body>
+</html>

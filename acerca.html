@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+
+    <title>Acerca de</title>
+
+    <!-- Bootswatch-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css"
+    />
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+      .hero-img {
+        max-height: 260px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="./img/flambe.png" alt="Logo" style="width: 35px; height: 35px" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarColor01"
+          aria-controls="navbarColor01"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarColor01">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="acerca.html">Acerca de</a>
+            </li>
+
+            <!-- DROPDOWN -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Categorías
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="desayuno.html">Desayuno</a></li>
+                <li><a class="dropdown-item" href="almuerzo.html">Almuerzo</a></li>
+                <li><a class="dropdown-item" href="cena.html">Cena</a></li>
+              </ul>
+              <li class="nav-item">
+               <a class="nav-link" href="#" id="btnFavoritos">
+                Favoritos
+               </a>
+              </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav> 
+
+    <!-- CONTENIDO -->
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="mb-2">Acerca del Recetario</h1>
+          <p class="text-muted mb-3">
+            Este recetario web fue creado como proyecto académico para la materia de
+            Programación para Internet. Su propósito es ofrecer recetas fáciles, rápidas y
+            organizadas por categorías (desayuno, almuerzo y cena), con ingredientes simples
+            y pasos claros.
+          </p>
+
+          <div class="d-flex gap-2 flex-wrap">
+            <span class="badge bg-success">Fácil</span>
+            <span class="badge bg-success">Rápido</span>
+            <span class="badge bg-success">Organizado</span>
+            <span class="badge bg-success">Responsivo</span>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          
+          <div class="card">
+            <img src="./img/slide.1.png" class="card-img-top hero-img" alt="Imagen de cocina" />
+            <div class="card-body">
+              <p class="card-text text-muted mb-0">
+                Explora recetas pensadas para el día a día: prácticas, claras y con tiempos aproximados.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4" />
+
+      <div class="row g-4">
+        <!-- OBJETIVO -->
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Objetivo del proyecto</h5>
+              <ul class="mb-0">
+                <li>Presentar recetas organizadas y fáciles de entender.</li>
+                <li>Aplicar HTML, CSS y Bootstrap en un sitio web funcional.</li>
+                <li>Practicar estructura de páginas, componentes y diseño responsivo.</li>
+                <li>Crear una experiencia clara con navegación por categorías.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PARA QUIÉN ES -->
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">¿Para quién está pensado?</h5>
+              <ul class="mb-0">
+                <li>Estudiantes o personas con poco tiempo.</li>
+                <li>Principiantes en la cocina.</li>
+                <li>Personas que buscan recetas prácticas y accesibles.</li>
+                <li>Usuarios que prefieren instrucciones paso a paso.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- CÓMO USARLO -->
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Cómo usar el sitio</h5>
+              <ol class="mb-0">
+                <li>Entra a “Categorías” desde el menú.</li>
+                <li>Elige Desayuno, Almuerzo o Cena.</li>
+                <li>Revisa ingredientes y preparación.</li>
+                <li>(Opcional) Deja una reseña .</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-white mt-5">
+      <div class="container text-center py-4">
+        <h5 class="mb-2">¿Tienes alguna duda o sugerencia?</h5>
+        <p class="mb-3">Contáctanos y comparte tu opinión sobre nuestras recetas.</p>
+        <a href="contacto.html" class="btn btn-light">Contáctanos</a>
+      </div>
+    </footer>
+    <script src="favoritos.js"></script>
+     <script src="mostrarFavoritos.js"></script>
+  </body>
+</html>

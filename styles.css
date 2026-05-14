@@ -1,0 +1,159 @@
+:root{
+  --bg: #f5efe6;
+  --paper: #fffdf8;
+  --text: #2f2f2f;
+  --muted: #6c757d;
+  --olive: #066780;
+  --oliveDark: #0d3e4dce;
+  --radius: 18px;
+}
+
+body{
+  background: linear-gradient(135deg, var(--bg), #eef5ea);
+  color: var(--text);
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* NavBar */
+.navbar{
+  box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+/* Hero */
+.hero-section{
+  padding: 70px 0;
+}
+
+.hero-wrap{
+  background: var(--paper);
+  border-radius: 22px;
+  box-shadow: 0 18px 45px rgba(0,0,0,.10);
+  border: 1px solid rgba(0,0,0,.06);
+  overflow: hidden;
+  padding: 28px;
+}
+
+.hero-title{
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 700;
+  color: #2f3b22;
+  line-height: 1.15;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+
+.hero-subtitle{
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 520px;
+}
+
+.btn-olive{
+  background-color: var(--olive);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-weight: 600;
+}
+
+.btn-olive:hover{
+  background-color: var(--oliveDark);
+  color: white;
+}
+
+.btn-outline-olive{
+  border: 2px solid var(--olive);
+  color: var(--olive);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-weight: 600;
+  background: transparent;
+}
+
+.btn-outline-olive:hover{
+  background-color: var(--olive);
+  color: white;
+}
+
+.hero-img{
+  height: 250px;
+  width: 300px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.15);
+}
+
+/* Carousel */
+.carousel{
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(0,0,0,.12);
+  margin-top: 8px;
+}
+
+.carousel-item img{
+  height: 360px;
+  object-fit: cover;
+}
+
+.carousel-caption{
+  background: rgba(0,0,0,.35);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
+/* Título */
+.section-title{
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: #2f3b22;
+  margin-top: 32px;
+}
+
+/* Cards */
+.recipe-card{
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(0,0,0,.10);
+  transition: transform .18s ease, box-shadow .18s ease;
+  height: 100%;
+}
+
+.recipe-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(0,0,0,.14);
+}
+
+.recipe-card .card-img-top{
+  height: 200px;
+  object-fit: cover;
+}
+
+.badge-soft{
+  background: rgba(107,142,35,.12);
+  color: #2f3b22;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-weight: 600;
+}
+
+.btn-primary{
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+
+.hero-section{
+  height: 85vh;
+  background:
+    linear-gradient(rgba(230, 243, 230, 0.5), rgba(106, 109, 106, 0.5)),
+    url("./img/cocina.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
