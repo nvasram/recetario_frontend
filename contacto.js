@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://recetario-backend-me0v.onrender.com";
 
 const formResena = document.getElementById("formResena");
 const formMensaje = document.getElementById("formMensaje");
